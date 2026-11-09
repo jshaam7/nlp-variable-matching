@@ -1,0 +1,7 @@
+# Direct dependencies only. Exact tested versions (incl. transitive) are in
+# requirements-lock.txt:  pip install -r requirements-lock.txt
+pandas>=2.2
+numpy>=1.26
+pyreadr>=0.5
+sentence-transformers>=3.0
+torch>=2.2
